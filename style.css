@@ -1,0 +1,210 @@
+.bg{
+    /* background-color: black; */
+    height: 5px;
+    width: 100%;
+}
+.main{
+    /* background-color: aqua; */
+    display: flex;
+    height: 50px;
+    width: 500px;
+}
+.main .bg img{
+    /* position: absolute; */
+    height: 400px;
+    width: 500px;
+    margin-left: 1200px;
+}
+.main .nav{
+    /* background-color: aqua; */
+    height: 100px;
+    width: 200px;
+    display: flex;
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.nav img{
+    height: 30px;
+    width: 100px;
+    margin-left: 80px;
+}
+.main .nav1{
+    /* background-color: aqua; */
+    height: 100px;
+    width: 1700px;
+    display: flex;
+    color: black;
+    justify-content: space-between;    
+}
+.nav1 p1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 2px;
+}
+.nav1 p2{
+    display: flex;
+    margin-left: 30px;
+    margin-top: 39px;
+}
+.nav1 p3{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+.nav1 p4{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+.nav1 p5{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+.main .nav2 button{
+height: 30px;
+width: 100px;
+border-radius: 90px;
+/* padding: 25px 30px; */
+margin-left: 300px;
+background-color: hsl(12, 88%, 59%);
+color: white;
+border: 0;
+text-align: right;
+display: flex;
+align-items: center;
+margin-left: 200px;
+margin-top: 25px;
+}
+
+.main1{
+    /* background-color: aqua; */
+    height: 600px;
+    width: 1200px;
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 100px;
+}
+.main1 .para{
+    /* background-color: blueviolet; */
+    height: 900px;
+    width: 500px;
+    margin-top: 50px;
+}
+.para h1{
+    font-size: 45px;
+}
+.para p{
+    margin-top: 5px;
+    font-size: 17px;
+}
+.para button{
+height: 30px;
+width: 95px;
+border-radius: 90px;
+/* padding: 25px 30px; */
+/* margin-right: 500px; */
+background-color: hsl(12, 88%, 59%);
+color: white;
+border: 0;
+text-align: center;
+display: flex;
+align-items: center;
+/* margin-left: 200px; */
+margin-top: 25px;
+padding-left: 20px;
+left: 100px;
+}
+.main1 .pic{
+    /* background-color: brown; */
+    height: 900px;
+    width: 500px;
+    position: absolute;
+    margin-left: 500px;
+    top: 50px;
+}
+.para h2{
+    font-size: 27px;
+    color: #292e51;
+}
+.para p{
+    font-size: 17px;
+        color: #292e51;
+}
+.pic button{
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    border: 0;
+    height: 35px;
+    width: 45px;
+    border-radius: 30px;
+}
+.pic .pic1{
+    /* background-color: aqua; */
+    height: 150px;
+    /* width: 500px; */
+    display: flex;
+}
+.pic1 h3{
+    /* display: flex; */
+    margin-top: 5px;
+    margin-left: 45px;
+    position: absolute;
+}
+.pic1 p{
+    margin-top: 40px;
+}
+
+.pic button{
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    border: 0;
+    height: 35px;
+    width: 45px;
+    border-radius: 30px;
+}
+.pic .pic2{
+    /* background-color: rgb(11, 255, 35); */
+    height: 150px;
+    /* width: 500px; */
+    display: flex;
+    margin-top: 2px;
+}
+.pic2 h3{
+    /* display: flex; */
+    margin-top: 5px;
+    margin-left: 45px;
+    position: absolute;
+}
+.pic2 p{
+    margin-top: 40px;
+}
+
+
+.pic button{
+    /* background-color: hsl(12, 88%, 59%); */
+    color: white;
+    border: 0;
+    height: 35px;
+    width: 45px;
+    border-radius: 30px;
+}
+.pic .pic3{
+    /* background-color: rgb(11, 255, 35); */
+    height: 150px;
+    /* width: 500px; */
+    display: flex;
+    margin-top: 2px;
+}
+.pic3 h3{
+    /* display: flex; */
+    margin-top: 5px;
+    margin-left: 45px;
+    position: absolute;
+}
+.pic3 p{
+    margin-top: 40px;
+}
